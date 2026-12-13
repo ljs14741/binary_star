@@ -1,6 +1,6 @@
 # wedding 과 같은 방식. 배포는 나중 (지금은 localhost 테스트 단계)
 # ===== Stage 1: 의존성 설치 및 빌드 =====
-FROM node:20-slim AS builder
+FROM node:22-slim AS builder
 
 RUN apt-get update -y && apt-get install -y openssl ca-certificates curl && rm -rf /var/lib/apt/lists/*
 
@@ -25,7 +25,7 @@ RUN bash scripts/download-geo.sh || true
 RUN npm run build
 
 # ===== Stage 2: 실행 =====
-FROM node:20-slim AS runner
+FROM node:22-slim AS runner
 
 RUN apt-get update -y && apt-get install -y openssl ca-certificates && rm -rf /var/lib/apt/lists/*
 
