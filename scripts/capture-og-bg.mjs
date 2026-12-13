@@ -1,5 +1,5 @@
 // 공유 이미지 배경(public/og/hill.jpg) 다시 찍기: 개발 서버(localhost:3100) 띄운 뒤 node scripts/capture-og-bg.mjs public/og/hill.jpg
-// playwright-core·chromium 경로는 docs/START.md "확인 방법" 참고
+// playwright-core·chromium 은 이 서버의 설치 경로를 그대로 씀 (아래 import·executablePath)
 import { chromium } from "/home/binary/.claude/skills/web-promo-video/tools/node_modules/playwright-core/index.mjs";
 const b = await chromium.launch({ executablePath: process.env.HOME + "/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome", args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
 const ctx = await b.newContext({ viewport: { width: 1200, height: 686 }, deviceScaleFactor: 1, locale: "ko-KR" });

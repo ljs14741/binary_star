@@ -1,4 +1,4 @@
-// 애드센스 자동광고. 2026-11-15 별말씀에선 분위기 때문에 끔(레이아웃에서 안 씀). 다시 켜려면 app/layout.tsx 에 <AdSenseAuto /> 를 넣으면 됨
+// 애드센스 자동광고. 분위기 때문에 지금은 끔(레이아웃에서 안 씀). 다시 켜려면 app/layout.tsx 에 <AdSenseAuto /> 를 넣으면 됨
 import Script from "next/script";
 import { ADSENSE_CLIENT, isLocalhost } from "@/lib/site";
 

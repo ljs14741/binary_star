@@ -1,4 +1,4 @@
-// 2차 기능: 별명 검수, 수정/삭제 10분 제한, 내리기/다시 올리기, IP 대역 공감 제한
+// 별명 검수, 수정/삭제 10분 제한, 내리기/다시 올리기, IP 대역 공감 제한
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { prisma } from "@/lib/prisma";
 import { cleanNickname, createStory, editStory, deleteStory, setWithdrawn, toggleEmpathy, getPublicStory, getMine } from "@/lib/stories";

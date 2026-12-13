@@ -139,7 +139,7 @@ function flameTexture(frame: number): THREE.Texture {
     return t;
 }
 
-// 모닥불 불꽃 크기 (2026-11-15 1.5배로 키움)
+// 모닥불 불꽃 크기
 const FLAME_W = 1.15, FLAME_H = 1.55;
 
 export class Scenery {
